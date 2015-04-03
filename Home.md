@@ -2,10 +2,10 @@ Welcome to the mapreduce wiki!
 
 # Report
 Report should cover the following points
-1. Describe the implementation
-1. Interesting improvements 
-1. Interesting Measurements
-1. Tasks performed by each team member
+* Describe the implementation
+* Interesting improvements 
+* Interesting Measurements
+* Tasks performed by each team member
 
 ### mvn dependency:
 https://gist.github.com/mit09/a2ef0208a31718928b85
