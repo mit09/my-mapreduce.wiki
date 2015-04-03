@@ -7,8 +7,8 @@ Report should cover the following points
 3. Interesting Measurements
 4. Tasks performed by each team member
 
-## mvn dependency:
+### mvn dependency:
 https://gist.github.com/mit09/a2ef0208a31718928b85
 
-Notes:
+###Notes: 
 java -cp .:jsoup.jar Tokenizer --term chocol --doc clueweb12-0000tw-13-04988
