@@ -10,5 +10,5 @@ Report should cover the following points
 ### mvn dependency:
 https://gist.github.com/mit09/a2ef0208a31718928b85
 
-###Notes: 
-java -cp .:jsoup.jar Tokenizer --term chocol --doc clueweb12-0000tw-13-04988
+###Running mapper on slave node: 
+go to target/classes folder &  java -cp .:/home/mit/Desktop/input/client/target/client-1.0-SNAPSHOT-jar-with-dependencies.jar neu.mapreduce.api.mapper.FooImpl
