@@ -7,6 +7,10 @@ Report should cover the following points
 * Interesting Measurements
 * Tasks performed by each team member
 
+##Related Projects:
+https://github.com/mit09/my-mapreduce-api
+https://github.com/mit09/my-mapreduce-client
+
 ### mvn dependency:
 https://gist.github.com/mit09/a2ef0208a31718928b85
 
