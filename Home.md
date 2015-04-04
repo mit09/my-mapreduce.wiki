@@ -10,6 +10,7 @@ Report should cover the following points
 ##Related Projects:
 * https://github.com/mit09/my-mapreduce-api
 * https://github.com/mit09/my-mapreduce-client
+* https://github.com/mit09/my-mapreduce-web-uploader
 
 ### mvn dependency:
 https://gist.github.com/mit09/a2ef0208a31718928b85
