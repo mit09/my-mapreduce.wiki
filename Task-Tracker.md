@@ -8,3 +8,4 @@
 * @mit, @srikar, @vishal: implemented shuffle phase, MyContext, MyWriteComparable, IntWritable, StringWritable, FloatWritable, WriteComparableFactory
 * @amitash: implemented MasterShuffleMerge 
 * @mit : extend MasterShuffleMerge to handle all values which implements MyWriteComparable
+* @mit : created reducer interface, implement reducer and created a sample client reducer program
