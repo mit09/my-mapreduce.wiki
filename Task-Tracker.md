@@ -9,3 +9,4 @@
 * @amitash: implemented MasterShuffleMerge 
 * @mit : extend MasterShuffleMerge to handle all values which implements MyWriteComparable
 * @mit : created reducer interface, implement reducer and created a sample client reducer program
+* @mit : updated mapper api to accept generic types
