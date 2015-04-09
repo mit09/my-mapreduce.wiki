@@ -5,3 +5,6 @@
 * @mit : purged the my-mapreduce git repositatory to igonre target folder and files created by IDE
 * @mit and @srikar: created the interface and implementation for MyContext
 * @mit: created repositories on github for API and client and commit the existing codebase
+* @mit, @srikar, @vishal: implemented shuffle phase, MyContext, MyWriteComparable, IntWritable, StringWritable, FloatWritable, WriteComparableFactory
+* @amitash: implemented MasterShuffleMerge 
+* @mit : extend MasterShuffleMerge to handle all values which implements MyWriteComparable
