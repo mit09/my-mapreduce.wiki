@@ -21,3 +21,7 @@ go to target/classes folder &  java -cp .:/home/mit/Desktop/input/client/target/
 ###Updating the local maven for API
 mvn install:install-file -Dfile=/home/mit/Desktop/input/api/target/api-1.0-SNAPSHOT.jar   -DgroupId=API  -DartifactId=api  -Dversion=1.0-SNAPSHOT  Dpackaging=jar -DgeneratePom=true
 
+
+###Disadvantages of our project
+If there are 3 Mapper slaves and one is very slow, others have to wait until the slowest slave has completed because master does not accept the key mapping file .
+
